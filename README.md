@@ -119,7 +119,5 @@ System.out.println(result2);
 
 ---
 
-## Author
 
-Ahmed
 
